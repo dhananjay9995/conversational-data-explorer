@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+pandas
+matplotlib
+langchain
+langgraph
+python-multipart
+duckdb
+langchain-community

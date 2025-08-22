@@ -1,0 +1,17 @@
+date,category,product,revenue,units,region
+2023-01-05,Electronics,Phone,1200,3,North
+2023-01-12,Home,Fan,200,5,West
+2023-02-02,Electronics,Laptop,2400,2,North
+2023-03-16,Clothing,T-Shirt,150,10,South
+2023-03-18,Home,Blender,90,2,East
+2023-04-02,Electronics,Headphones,300,6,West
+2023-05-21,Clothing,Jeans,500,5,South
+2023-05-30,Home,Vacuum,400,1,North
+2023-06-10,Electronics,Monitor,800,2,East
+2023-07-08,Clothing,Jacket,900,3,West
+2024-01-11,Electronics,Tablet,1100,2,North
+2024-02-19,Home,Heater,250,1,South
+2024-03-05,Clothing,Shoes,700,2,East
+2024-04-22,Home,Coffee Maker,130,1,West
+2024-05-14,Electronics,Camera,1500,1,North
+2024-06-29,Clothing,Hat,120,4,South
